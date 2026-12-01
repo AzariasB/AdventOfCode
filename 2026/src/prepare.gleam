@@ -27,8 +27,7 @@ fn year_opt() -> Opt(Int) {
   opt.new("year")
   |> opt.int
   |> opt.help("Year to download the exercise from")
-  |> opt.default(2025)
-  //current_date().year)
+  |> opt.default(current_date().year)
 }
 
 fn day_opt() -> Opt(Int) {
