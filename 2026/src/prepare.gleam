@@ -87,15 +87,15 @@ fn prepare_test(args: DownloadArgs) -> DownloadArgs {
         <> content
         <> "\n\npub fn "
         <> day_format
-        <> "_test() {\n assert "
+        <> "_test() {
+  let content = file.read(\"./input/"
         <> day_format
-        <> ".part_1(\"./input/"
+        <> ".txt\")
+  assert "
         <> day_format
-        <> ".txt\") == 0\n assert "
+        <> ".part_1(content) == 0\n assert "
         <> day_format
-        <> ".part_2(\"./input/"
-        <> day_format
-        <> ".txt\") == 0\n}"
+        <> ".part_2(content) == 0\n}"
       let assert Ok(res) =
         simplifile.write("./test/aoc_2026_test.gleam", nw_content)
       res
