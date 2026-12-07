@@ -3,6 +3,8 @@ import day02
 import day03
 import day04
 import day05
+import day06
+import day07
 import gleeunit
 import util/file
 
@@ -38,4 +40,16 @@ pub fn day05_test() {
   let content = file.read("./input/day05.txt")
   assert day05.part_1(content) == 19_411
   assert day05.part_2(content) == 40_602_650
+}
+
+pub fn day07_test() {
+  let content = file.read("./input/day07.txt")
+  assert day07.part_1(content) == 0
+  assert day07.part_2(content) == 0
+}
+
+pub fn day06_test() {
+  let content = file.read("./input/day06.txt")
+  assert day06.part_1(content) == 887
+  assert day06.part_2(content) == "30,53"
 }
