@@ -1,3 +1,7 @@
+import gleam/int
+import gleam/string
+import util/parse
+
 pub type Point {
   Point(x: Int, y: Int)
 }
@@ -6,6 +10,29 @@ pub fn move(p: Point, x: Int, y: Int) -> Point {
   Point(p.x + x, p.y + y)
 }
 
+pub fn move_by(origin: Point, by: Point) -> Point {
+  move(origin, by.x, by.y)
+}
+
+pub fn to_string(point: Point) -> String {
+  int.to_string(point.x) <> "," <> int.to_string(point.y)
+}
+
 pub fn zero() -> Point {
   Point(0, 0)
+}
+
+pub fn parse(point_str: String) -> Point {
+  let assert Ok(#(left, right)) = string.split_once(point_str, ",")
+  Point(parse.int(left), parse.int(right))
+}
+
+pub fn middle(between: Point, and: Point) -> Point {
+  let bigx = int.max(between.x, and.x)
+  let smallx = int.min(between.x, and.x)
+
+  let bigy = int.max(between.y, and.y)
+  let smally = int.min(between.y, and.y)
+
+  Point(smallx + { bigx - smallx } / 2, smally + { bigy - smally } / 2)
 }

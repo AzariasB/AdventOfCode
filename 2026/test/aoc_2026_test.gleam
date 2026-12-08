@@ -42,14 +42,14 @@ pub fn day05_test() {
   assert day05.part_2(content) == 40_602_650
 }
 
-pub fn day07_test() {
-  let content = file.read("./input/day07.txt")
-  assert day07.part_1(content) == 0
-  assert day07.part_2(content) == 0
-}
-
 pub fn day06_test() {
   let content = file.read("./input/day06.txt")
   assert day06.part_1(content) == 887
   assert day06.part_2(content) == "30,53"
+}
+
+pub fn day07_test() {
+  let content = file.read("./input/day07.txt")
+  assert day07.part_1(content) == "14478,11722"
+  assert day07.part_2(content) == "15654,19830"
 }
