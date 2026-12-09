@@ -5,6 +5,7 @@ import day04
 import day05
 import day06
 import day07
+import day08
 import gleeunit
 import util/file
 
@@ -52,4 +53,10 @@ pub fn day07_test() {
   let content = file.read("./input/day07.txt")
   assert day07.part_1(content) == "14478,11722"
   assert day07.part_2(content) == "15654,19830"
+}
+
+pub fn day08_test() {
+  let content = file.read("./input/day08.txt")
+  assert day08.part_1(content) == "hgtdcwscvstdcvhg"
+  assert day08.part_2(content) == "tsvcwshgcdcwshgt"
 }
