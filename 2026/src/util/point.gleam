@@ -14,6 +14,14 @@ pub fn move_by(origin: Point, by: Point) -> Point {
   move(origin, by.x, by.y)
 }
 
+pub fn difference(between: Point, and: Point) -> Point {
+  Point(between.x - and.x, between.y - and.y)
+}
+
+pub fn invert(this: Point) -> Point {
+  Point(-this.x, -this.y)
+}
+
 pub fn to_string(point: Point) -> String {
   int.to_string(point.x) <> "," <> int.to_string(point.y)
 }
@@ -36,3 +44,5 @@ pub fn middle(between: Point, and: Point) -> Point {
 
   Point(smallx + { bigx - smallx } / 2, smally + { bigy - smally } / 2)
 }
+
+pub const cardinals = [Point(0, 1), Point(0, -1), Point(-1, 0), Point(1, 0)]
