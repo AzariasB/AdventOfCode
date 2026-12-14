@@ -1,11 +1,9 @@
-import clip/opt
 import gleam/bool
 import gleam/dict
 import gleam/int
 import gleam/io
 import gleam/list
 import gleam/option
-import gleam/set
 import gleam/string
 import util/file
 import util/parse

@@ -45,4 +45,12 @@ pub fn middle(between: Point, and: Point) -> Point {
   Point(smallx + { bigx - smallx } / 2, smally + { bigy - smally } / 2)
 }
 
-pub const cardinals = [Point(0, 1), Point(0, -1), Point(-1, 0), Point(1, 0)]
+pub const north = Point(0, -1)
+
+pub const south = Point(0, 1)
+
+pub const east = Point(1, 0)
+
+pub const west = Point(-1, 0)
+
+pub const cardinals = [south, north, west, east]

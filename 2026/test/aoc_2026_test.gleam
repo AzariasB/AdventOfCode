@@ -85,6 +85,5 @@ pub fn day11_test() {
 
 pub fn day12_test() {
   let content = file.read("./input/day12.txt")
-  assert day12.part_1(content) == 0
-  assert day12.part_2(content) == 0
+  assert day12.part_1(content) == 924_438_877_889_258
 }
